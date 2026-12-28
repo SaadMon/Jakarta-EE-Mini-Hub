@@ -16,7 +16,13 @@
   <br/>
   <label> Age : </label> <input type="number" name="age" value=""/>
   <br/>
-  <label> Sexe : </label> <input type="radio" name="sex" value="homme"/> <input type="radio" name="sex" value="female"/>
+  <label>Sexe :</label>
+
+  <input type="radio" id="homme" name="sex" value="homme" />
+  <label for="homme">Homme</label>
+
+  <input type="radio" id="femme" name="sex" value="femme" />
+  <label for="femme">Femme</label>
   <br/>
   <label> language : </label> <input type="checkbox" name="lang" value="java"/> java
    <input type="checkbox" name="lang" value="php"/> php
