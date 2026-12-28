@@ -5,16 +5,20 @@
 [![UI](https://img.shields.io/badge/UI-Responsive%20Dark%20Cards-0EA5E9?style=for-the-badge&logo=css3&logoColor=white)](#)
 [![Build](https://img.shields.io/badge/Build-Maven%20WAR-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)](#)
 
+<p align="center">
+  <img src="docs/banner.jpeg" alt="Jakarta EE JSP Mini-Hub Preview" width="100%">
+</p>
+
 > A clean, responsive **Jakarta EE / JSP** mini web application combining a central hub dashboard (`index.jsp`), a server-side arithmetic calculator (`calculator.jsp`), and a personal profile & stack form (`InfoPerso.jsp`)—built as a stepping stone toward an MVC servlet architecture.
 
 ---
 
 ## ✨ Features
 
-* 🏠 **Hub Dashboard (`index.jsp`)**: Responsive dark-card layout displaying navigation entry points, formatted profile summaries with language badges, and server-side calculation results (including divide-by-zero and invalid-number handling)[cite: 1, 2, 3].
-* 🧮 **Server-Side Calculator (`calculator.jsp`)**: Supports addition (`+`), subtraction (`-`), multiplication (`×`), and division (`÷`) with decimal inputs (`step="any"`) and `POST` submission[cite: 1, 2].
-* 🧑‍💻 **Personal Info Form (`InfoPerso.jsp`)**: Captures name, age, gender (`homme` / `femme`), and multi-select programming languages (`Java`, `PHP`, `Python`, `Rust`) with reset support[cite: 2, 3].
-* 🔗 **Servlet Bridge**: Includes a direct link to `/hello-servlet` for testing servlet routing alongside JSP views[cite: 2].
+* 🏠 **Hub Dashboard (`index.jsp`)**: Responsive dark-card layout displaying navigation entry points, formatted profile summaries with language badges, and server-side calculation results (including divide-by-zero and invalid-number handling).
+* 🧮 **Server-Side Calculator (`calculator.jsp`)**: Supports addition (`+`), subtraction (`-`), multiplication (`×`), and division (`÷`) with decimal inputs (`step="any"`) and `POST` submission.
+* 🧑‍💻 **Personal Info Form (`InfoPerso.jsp`)**: Captures name, age, gender (`homme` / `femme`), and multi-select programming languages (`Java`, `PHP`, `Python`, `Rust`) with reset support.
+* 🔗 **Servlet Bridge**: Includes a direct link to `/hello-servlet` for testing servlet routing alongside JSP views.[cite: 1, 2, 3]
 
 ---
 
@@ -22,6 +26,8 @@
 
 ```text
 jakarta-jsp-mini-hub/
+├── images/
+│   └── banner.png             # Project preview / banner image
 ├── pom.xml
 ├── Dockerfile                 # Optional: Tomcat containerization
 ├── README.md
@@ -49,8 +55,8 @@ jakarta-jsp-mini-hub/
 ### Build & Run
 1. **Clone the repository**
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/jakarta-jsp-mini-hub.git
-   cd jakarta-jsp-mini-hub
+   git clone [https://github.com/SaadMon/JSP-infos-entry-calculator.git](https://github.com/SaadMon/JSP-infos-entry-calculator.git)
+   cd JSP-infos-entry-calculator
    ```
 2. **Package the WAR archive**
    ```bash
